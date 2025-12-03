@@ -9,4 +9,4 @@ if __name__ == "__main__":
     except ValueError:
         print("Invalid input. Please enter numeric values.")
     else:
-        print("Sum:", sum_two_numbers(x, y))
+        print("Sum of no.:", sum_two_numbers(x, y))
